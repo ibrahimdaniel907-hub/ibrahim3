@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ibrahim's personal portfolio website">
+  <title>Ibrahim | Personal Portfolio</title>
+  <link rel="icon" type="image/png" href="images/ibrahim-logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="#home" aria-label="Ibrahim home"><img src="images/IBRAHIM-LOGO (2).png" alt="Ibrahim logo"></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Ibrahim Daniel</span></h1>
+        <h2>Computer Science Student &amp; Aspiring Developer</h2>
+        <p class="intro">I enjoy learning technology, solving problems, and creating useful digital experiences. This is a place to explore my work, skills, and journey.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View My Work</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="profile-wrap">
+        <div class="profile-frame">
+          <img id="profilePreview" src="images/image.jpg" alt="Ibrahim's profile">
+        </div>
+        <input type="file" id="profileUpload" accept="image/*" hidden>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-layout">
+        <div class="about-photo-wrap">
+          <div class="about-photo-frame"><img id="aboutPhotoPreview" src="images/IMGAGE2.jpg" alt="Placeholder for Ibrahim's picture"></div>
+          <input type="file" id="aboutPhotoUpload" accept="image/*" hidden>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">GET TO KNOW ME</p>
+          <h2 class="section-title">About <span>Me</span></h2>
+          <h1>Hi, I'm <span>Ibrahim Daniel</span></h1>
+          <p class="section-text">I am a Compuer Science student at University of Maiduguri, base in Maiduguri, Borno State, Nigeria. My passion is to translate ideas into accessible, dependable web application or website that solve everyday promble Businesses and organizationss. I am passionate about computer science and technology. turning ideas into practical projects.</p>
+          <p class="section-text"> During my Industrial W0rk Experience Scheme (SIWES) in web Development at Giit Computer LTD. I am building my knowledge in programming, web development, and problem-solving, and I enjoy turning ideas into practical projects.</p>
+          <p class="section-text">This portfolio will grow as I complete more projects, learn new skills, and gain experience.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="eyebrow">WHAT I'M LEARNING</p>
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon skill-brand"><svg class="brand-svg html-logo" viewBox="0 0 64 64" role="img" aria-label="HTML5 logo"><path fill="#E44D26" d="M8 5h48l-4.4 48L32 59 12.4 53z"/><path fill="#F16529" d="M32 9H12l3.6 40L32 54z"/><path fill="#fff" d="M19 18h27l-.7 6H25l.8 6h19l-2 16-10.8 3.1L21 46.2l-.8-7h6l.4 3.8 5.4 1.5 5.3-1.5.7-6.1H20.5z"/></svg><svg class="brand-svg css-logo" viewBox="0 0 64 64" role="img" aria-label="CSS3 logo"><path fill="#1572B6" d="M8 5h48l-4.4 48L32 59 12.4 53z"/><path fill="#33A9DC" d="M32 9H12l3.6 40L32 54z"/><path fill="#fff" d="M19 18h27l-.7 6H25l.8 6h19l-2 16-10.8 3.1L21 46.2l-.8-7h6l.4 3.8 5.4 1.5 5.3-1.5.7-6.1H20.5z"/></svg></div><h3>HTML &amp; CSS</h3><p>Building and styling responsive web pages.</p></article>
+        <article class="skill-card"><div class="skill-icon skill-brand"><svg class="brand-svg js-logo" viewBox="0 0 64 64" role="img" aria-label="JavaScript logo"><rect x="3" y="3" width="58" height="58" rx="5" fill="#F7DF1E"/><text x="31" y="45" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#202020">JS</text></svg></div><h3>JavaScript</h3><p>Learning to make websites interactive.</p></article>
+        <article class="skill-card"><div class="skill-icon skill-brand"><svg class="brand-svg code-logo" viewBox="0 0 48 48" role="img" aria-label="Programming"><rect x="2" y="4" width="44" height="40" rx="8" fill="#253858"/><path d="m19 15-9 9 9 9M29 15l9 9-9 9" fill="none" stroke="#63D3FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="m26 12-5 24" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></div><h3>Programming</h3><p>Developing logical thinking and coding skills.</p></article>
+        <article class="skill-card"><div class="skill-icon skill-brand"><svg class="brand-svg figma-logo" viewBox="0 0 48 48" role="img" aria-label="Figma"><path fill="#F24E1E" d="M16 3h8v14h-8a7 7 0 0 1 0-14"/><path fill="#FF7262" d="M24 3h8a7 7 0 0 1 0 14h-8z"/><path fill="#A259FF" d="M16 17h8v14h-8a7 7 0 0 1 0-14"/><path fill="#1ABCFE" d="M24 17h8a7 7 0 0 1 0 14h-8z"/><path fill="#0ACF83" d="M16 31h8v7a7 7 0 1 1-8-7"/></svg></div><h3>UI Design</h3><p>Exploring clean layouts and user-friendly designs.</p></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <p class="eyebrow">A FEW THINGS I'VE WORKED ON</p>
+        <h2 class="section-title">My <span>Projects</span></h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <img class="project-image" src="images/PROJEC1.jpg" alt="Project one preview" id="projectPreview1">
+            <div class="project-content"><span class="project-number">PROJECT 01</span><h3>Personal Website</h3><p>A website created to practise HTML and CSS layout.</p>
+            <input id="projectUpload1" type="file" accept="image/*" hidden></div>
+          </article>
+          <article class="project-card">
+            <img class="project-image" src="images/PROJECT2.jpg" alt="Project two preview" id="projectPreview2">
+            <div class="project-content"><span class="project-number">PROJECT 02</span><h3>Student Project</h3><p>Write a short explanation of a school or personal project here.</p>
+            <input id="projectUpload2" type="file" accept="image/*" hidden></div>
+          </article>
+          <article class="project-card">
+            <img class="project-image" src="images/PROJEC3.jpg" alt="Project three preview" id="projectPreview3">
+            <div class="project-content"><span class="project-number">PROJECT 03</span><h3>Coming Soon</h3><p>Showcase another project as you continue learning.</p>
+            <input id="projectUpload3" type="file" accept="image/*" hidden></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+        <section class="section learning-section" id="journey">
+      <div class="container">
+        <p class="eyebrow">MY SIWES TRAINING PROGRESS</p>
+        <h2 class="section-title">My SIWES Journey <span>— GIIT Computer Ltd</span></h2>
+        <p class="section-text">A record of my practical web development training, from foundational web concepts to interactive projects.</p>
+        <div class="learning-grid">
+          <article class="learning-card"><span class="learning-phase">PHASE 01 </span><h3>Onboarding &amp; Web Architecture Fundamentals</h3><p>Introduced to the working environment at GIIT Computer Ltd and the fundamentals of web development. Learned how websites are structured, the roles of HTML, CSS and JavaScript, and proper project folder organization.</p></article>
+          <article class="learning-card"><span class="learning-phase">PHASE 02 </span><h3>HTML Structure &amp; Semantic Markup</h3><p>Practised writing HTML code, creating headings, paragraphs, lists, hyperlinks, images and forms. Learned how to structure web pages using semantic HTML elements.</p></article>
+          <article class="learning-card"><span class="learning-phase">PHASE 03 </span><h3>Modern CSS Layouts &amp; Responsive Design</h3><p>Learned how to style websites using CSS, including colours, typography, margins, padding, borders, Flexbox and Grid. Practised making web pages responsive for mobile and desktop screens.</p></article>
+          <article class="learning-card"><span class="learning-phase">PHASE 04 </span><h3>JavaScript Interactivity &amp; Client-Side Logic</h3><p>Introduced to JavaScript programming, variables, functions, events and DOM manipulation. Practised making web pages interactive through button clicks, simple validation and dynamic content.</p></article>
+          <article class="learning-card"><span class="learning-phase">PHASE 06 </span><h3>Website Development &amp; Debugging</h3><p>Applied HTML, CSS and JavaScript to develop simple web projects. Learned how to identify coding errors, debug problems, test web pages and improve website layouts.</p></article>
+          <article class="learning-card"><span class="learning-phase learning-capstone">PORTFOLIO PROJECT</span><h3>Portfolio Project &amp; Practical Application</h3><p>Worked on a personal web development project, combining the skills acquired during training to create and organize web pages. Reviewed previous lessons, improved design and tested the final project.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2 class="section-title">Contact <span>Me</span></h2>
+      <p class="section-text">Have a project, website idea, or collaboration in mind? Send me a message.</p>
+      <div class="contact-panel-grid">
+        <article class="contact-details-card">
+          <h3>Direct Contact Details</h3>
+          <p class="contact-card-intro">Fast response for website projects, design work, and collaborations.</p>
+          <div class="contact-detail">
+            <span class="detail-label">EMAIL ADDRESS</span>
+            <a class="email-address" href="mailto:skyab122144@gmail.com">skyab122144@gmail.com</a>
+            <button class="copy-email" type="button" id="copyEmail">Copy</button>
+          </div>
+          <div class="contact-detail">
+            <span class="detail-label">INSTAGRAM</span>
+            <a href="https://www.instagram.com/ibrahimbuba824/" target="_blank" rel="noopener noreferrer">@ibrahimbuba824 ↗</a>
+          </div>
+          <div class="contact-detail">
+            <span class="detail-label">SERVICES</span>
+            <p>Web design · Frontend development · UI design</p>
+          </div>
+          <div class="contact-detail">
+            <span class="detail-label">CONTACT</span>
+            <a href="mailto:skyab122144@gmail.com">Send me an email ↗</a>
+          </div>
+        </article>
+        <form class="inquiry-card" id="inquiryForm">
+          <h3>Send a Hiring Inquiry</h3>
+          <div class="form-row">
+            <label>Full Name
+              <input type="text" name="name" placeholder="e.g. ibrahim musa" required>
+            </label>
+            <label>Your Email
+              <input type="email" name="senderEmail" placeholder="you@example.com" required>
+            </label>
+          </div>
+          <label>Project Type
+            <select name="projectType" required>
+              <option value="" disabled selected>Select a project type</option>
+              <option>Business / Company Website</option>
+              <option>Portfolio Website</option>
+              <option>Landing Page</option>
+              <option>UI / UX Design</option>
+              <option>Frontend Development</option>
+              <option>Other / Collaboration</option>
+            </select>
+          </label>
+          <label>Project Details
+            <textarea name="details" rows="5" placeholder="Tell me about your website goals, timeline, and features needed..." required></textarea>
+          </label>
+          <button class="send-inquiry" type="submit">Send Message to Ibrahim</button>
+          <p class="form-note">This opens your email app with the inquiry ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Ibrahim. Designed with purpose.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
